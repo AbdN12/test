@@ -1,0 +1,133 @@
+2024-11-14 08:00:15,4624,john.doe,192.168.1.10,Morning login - workstation startup
+2024-11-14 08:01:30,4624,alice.martin,192.168.1.12,Login - email client
+2024-11-14 08:02:45,4624,bob.smith,192.168.1.15,Regular morning access
+2024-11-14 08:05:20,4624,sarah.jones,192.168.1.18,Login successful
+2024-11-14 08:10:00,4624,mike.wilson,192.168.1.20,Workstation login
+2024-11-14 08:15:30,4624,emma.brown,192.168.1.22,Morning access
+2024-11-14 08:20:15,4624,david.lee,192.168.1.25,Login - file server access
+2024-11-14 08:25:00,4624,lisa.taylor,192.168.1.28,Regular login
+2024-11-14 08:30:45,4624,james.white,192.168.1.30,Login successful
+2024-11-14 08:35:20,4624,sophia.clark,192.168.1.32,Morning workstation access
+2024-11-14 08:40:00,4624,robert.hall,192.168.1.35,Login - network drive mapping
+2024-11-14 08:45:30,4624,olivia.king,192.168.1.38,Regular access
+2024-11-14 08:50:15,4624,william.wright,192.168.1.40,Login successful
+2024-11-14 08:55:00,4624,ava.lopez,192.168.1.42,Morning login
+2024-11-14 09:00:00,4624,noah.hill,192.168.1.45,Workstation startup
+2024-11-14 09:05:30,4624,isabella.green,192.168.1.48,Regular morning access
+2024-11-14 09:10:15,4624,liam.adams,192.168.1.50,Login - email access
+2024-11-14 09:15:00,4624,mia.baker,192.168.1.52,Login successful
+2024-11-14 09:20:45,4624,ethan.nelson,192.168.1.55,Regular access
+2024-11-14 09:25:30,4624,charlotte.carter,192.168.1.58,Morning login
+2024-11-14 09:30:00,4625,john.doe,192.168.1.10,Failed login - typo in password
+2024-11-14 09:30:10,4624,john.doe,192.168.1.10,Login successful after retry
+2024-11-14 09:35:15,4624,amelia.mitchell,192.168.1.60,Login - file access
+2024-11-14 09:40:00,4624,oliver.perez,192.168.1.62,Regular login
+2024-11-14 09:45:30,4624,harper.roberts,192.168.1.65,Workstation access
+2024-11-14 09:50:15,4625,alice.martin,192.168.1.12,Failed login - caps lock
+2024-11-14 09:50:25,4624,alice.martin,192.168.1.12,Login successful
+2024-11-14 09:55:00,4624,elijah.turner,192.168.1.68,Morning access
+2024-11-14 10:00:00,4625,admin,192.168.1.100,Failed login attempt
+2024-11-14 10:00:05,4625,admin,192.168.1.100,Failed login attempt
+2024-11-14 10:00:10,4625,admin,192.168.1.100,Failed login attempt
+2024-11-14 10:00:15,4625,admin,192.168.1.100,Failed login attempt
+2024-11-14 10:00:20,4625,admin,192.168.1.100,Failed login attempt
+2024-11-14 10:00:25,4624,admin,192.168.1.100,Successful login - SUSPICIOUS
+2024-11-14 10:05:00,4624,evelyn.phillips,192.168.1.70,Regular login
+2024-11-14 10:10:30,4624,alexander.campbell,192.168.1.72,Login successful
+2024-11-14 10:15:15,4624,abigail.parker,192.168.1.75,Workstation access
+2024-11-14 10:20:00,4624,daniel.evans,192.168.1.78,Regular morning login
+2024-11-14 10:25:45,4624,emily.edwards,192.168.1.80,Login - database access
+2024-11-14 10:30:30,4624,matthew.collins,192.168.1.82,Login successful
+2024-11-14 10:35:15,4624,ella.stewart,192.168.1.85,Regular access
+2024-11-14 10:40:00,4624,michael.morris,192.168.1.88,Login - network resources
+2024-11-14 10:45:30,4624,elizabeth.rogers,192.168.1.90,Workstation login
+2024-11-14 10:50:15,4624,benjamin.reed,192.168.1.92,Regular access
+2024-11-14 10:55:00,4624,victoria.cook,192.168.1.95,Login successful
+2024-11-14 11:00:00,4624,henry.morgan,192.168.1.98,Late morning login
+2024-11-14 11:05:30,4624,grace.bell,192.168.1.100,Regular access
+2024-11-14 11:10:15,4624,samuel.murphy,192.168.1.102,Login - file server
+2024-11-14 11:15:00,4625,bob.smith,192.168.1.15,Failed login - forgot password
+2024-11-14 11:15:30,4624,bob.smith,192.168.1.15,Login successful after reset
+2024-11-14 11:20:45,4624,chloe.bailey,192.168.1.105,Regular login
+2024-11-14 11:25:30,4624,jackson.rivera,192.168.1.108,Workstation access
+2024-11-14 11:30:00,4624,zoe.cooper,192.168.1.110,Login successful
+2024-11-14 11:35:15,4624,lucas.richardson,192.168.1.112,Regular access
+2024-11-14 11:40:00,4624,lily.cox,192.168.1.115,Login - email client
+2024-11-14 11:45:30,4624,jack.howard,192.168.1.118,Workstation login
+2024-11-14 11:50:15,4624,aria.ward,192.168.1.120,Regular morning access
+2024-11-14 11:55:00,4624,aiden.torres,192.168.1.122,Login successful
+2024-11-14 12:00:00,4634,john.doe,192.168.1.10,Logout - lunch break
+2024-11-14 12:05:00,4634,alice.martin,192.168.1.12,Logout - lunch
+2024-11-14 12:10:00,4634,sarah.jones,192.168.1.18,Logout for break
+2024-11-14 12:15:00,4634,mike.wilson,192.168.1.20,Session logout
+2024-11-14 13:00:15,4624,john.doe,192.168.1.10,Back from lunch
+2024-11-14 13:05:30,4624,alice.martin,192.168.1.12,Afternoon login
+2024-11-14 13:10:00,4624,sarah.jones,192.168.1.18,Login after lunch
+2024-11-14 13:15:45,4624,mike.wilson,192.168.1.20,Regular afternoon access
+2024-11-14 13:20:30,4624,emma.brown,192.168.1.22,Login successful
+2024-11-14 13:25:15,4624,david.lee,192.168.1.25,Afternoon workstation access
+2024-11-14 13:30:00,4624,lisa.taylor,192.168.1.28,Regular login
+2024-11-14 13:35:45,4624,james.white,192.168.1.30,Login - file access
+2024-11-14 13:40:30,4624,sophia.clark,192.168.1.32,Afternoon access
+2024-11-14 13:45:15,4624,robert.hall,192.168.1.35,Login successful
+2024-11-14 13:50:00,4624,olivia.king,192.168.1.38,Regular afternoon login
+2024-11-14 13:55:45,4624,william.wright,192.168.1.40,Workstation access
+2024-11-14 14:00:30,4624,ava.lopez,192.168.1.42,Login - network resources
+2024-11-14 14:05:15,4624,noah.hill,192.168.1.45,Regular access
+2024-11-14 14:10:00,4624,isabella.green,192.168.1.48,Login successful
+2024-11-14 14:15:45,4624,liam.adams,192.168.1.50,Afternoon login
+2024-11-14 14:20:30,4624,mia.baker,192.168.1.52,Workstation access
+2024-11-14 14:25:15,4624,ethan.nelson,192.168.1.55,Regular access
+2024-11-14 14:30:00,4625,test_account,10.0.0.50,Failed login - unknown user
+2024-11-14 14:30:10,4625,admin_backup,10.0.0.50,Failed login - password spray
+2024-11-14 14:30:20,4625,root,10.0.0.50,Failed login - password spray
+2024-11-14 14:30:30,4625,administrator,10.0.0.50,Failed login - password spray
+2024-11-14 14:30:40,4625,sysadmin,10.0.0.50,Failed login - password spray attempt
+2024-11-14 14:35:00,4624,charlotte.carter,192.168.1.58,Regular login
+2024-11-14 14:40:45,4624,amelia.mitchell,192.168.1.60,Afternoon access
+2024-11-14 14:45:30,4624,oliver.perez,192.168.1.62,Login successful
+2024-11-14 14:50:15,4624,harper.roberts,192.168.1.65,Regular access
+2024-11-14 14:55:00,4624,elijah.turner,192.168.1.68,Workstation login
+2024-11-14 15:00:45,4624,evelyn.phillips,192.168.1.70,Afternoon login
+2024-11-14 15:05:30,4624,alexander.campbell,192.168.1.72,Regular access
+2024-11-14 15:10:15,4624,abigail.parker,192.168.1.75,Login successful
+2024-11-14 15:15:00,4624,daniel.evans,192.168.1.78,Workstation access
+2024-11-14 15:20:45,4624,emily.edwards,192.168.1.80,Regular afternoon login
+2024-11-14 15:25:30,4624,matthew.collins,192.168.1.82,Login - database access
+2024-11-14 15:30:15,4624,ella.stewart,192.168.1.85,Regular access
+2024-11-14 15:35:00,4624,michael.morris,192.168.1.88,Login successful
+2024-11-14 15:40:45,4624,elizabeth.rogers,192.168.1.90,Afternoon access
+2024-11-14 15:45:30,4624,benjamin.reed,192.168.1.92,Workstation login
+2024-11-14 15:50:15,4624,victoria.cook,192.168.1.95,Regular access
+2024-11-14 15:55:00,4672,guest_user,192.168.1.200,Privilege use by standard account - SUSPICIOUS
+2024-11-14 16:00:00,4624,henry.morgan,192.168.1.98,Late afternoon login
+2024-11-14 16:05:45,4624,grace.bell,192.168.1.100,Regular access
+2024-11-14 16:10:30,4624,samuel.murphy,192.168.1.102,Login successful
+2024-11-14 16:15:15,4624,chloe.bailey,192.168.1.105,Workstation access
+2024-11-14 16:20:00,4624,jackson.rivera,192.168.1.108,Regular login
+2024-11-14 16:25:45,4624,zoe.cooper,192.168.1.110,Afternoon access
+2024-11-14 16:30:30,4624,lucas.richardson,192.168.1.112,Login successful
+2024-11-14 16:35:15,4624,lily.cox,192.168.1.115,Regular access
+2024-11-14 16:40:00,4624,jack.howard,192.168.1.118,Workstation login
+2024-11-14 16:45:45,4624,aria.ward,192.168.1.120,Afternoon access
+2024-11-14 16:50:30,4624,aiden.torres,192.168.1.122,Login successful
+2024-11-14 17:00:00,4634,john.doe,192.168.1.10,End of day logout
+2024-11-14 17:05:15,4634,alice.martin,192.168.1.12,Session closed
+2024-11-14 17:10:30,4634,bob.smith,192.168.1.15,Logout - end of workday
+2024-11-14 17:15:45,4634,sarah.jones,192.168.1.18,Session logout
+2024-11-14 17:20:00,4634,mike.wilson,192.168.1.20,Workstation logout
+2024-11-14 17:25:15,4634,emma.brown,192.168.1.22,End of day session close
+2024-11-14 17:30:30,4634,david.lee,192.168.1.25,Logout successful
+2024-11-14 17:35:45,4634,lisa.taylor,192.168.1.28,Session closed
+2024-11-14 17:40:00,4634,james.white,192.168.1.30,End of workday logout
+2024-11-14 17:45:15,4634,sophia.clark,192.168.1.32,Logout - evening
+2024-11-14 17:50:30,4634,robert.hall,192.168.1.35,Session logout
+2024-11-14 17:55:45,4634,olivia.king,192.168.1.38,Workstation closed
+2024-11-14 18:00:00,4634,william.wright,192.168.1.40,End of day logout
+2024-11-14 18:05:15,4634,ava.lopez,192.168.1.42,Session closed
+2024-11-14 18:10:30,4634,noah.hill,192.168.1.45,Logout successful
+2024-11-14 23:15:00,4624,night.admin,10.10.10.1,Off-hours admin access - SUSPICIOUS
+2024-11-14 23:20:30,4624,system.backup,192.168.1.250,Late night backup job
+2024-11-14 23:30:45,4624,jane.smith,192.168.1.150,Late night login - SUSPICIOUS
+2024-11-14 23:45:00,1102,unknown.user,10.20.30.40,Security audit log cleared - CRITICAL
+2024-11-14 23:50:15,4719,unknown.user,10.20.30.40,Audit policy changed - CRITICAL
